@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+
+<!-- MidnightNexus Kvantum Theme SVG -->
+<!-- Colors:
+  bg:      #0F111A
+  bg2:     #1a1d2e
+  bg3:     1a1d2e
+  fg:      #C0CAF5
+  grey:    #1a1d2e
+  blue:    #7AA2F7
+  cyan:    #7DCFFF
+  magenta: #BB9AF7
+  green:   #9ECE6A
+  yellow:  #E0AF68
+  red:     #F7768E
+  orange:  #FF9E64
+-->
+
+<!-- ====== PUSH BUTTON ====== -->
+<g id="PanelButtonCommand">
+  <rect id="PanelButtonCommand-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="PanelButtonCommand-focused" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:#1a1d2e;stroke:#7AA2F7;stroke-width:1"/>
+  <rect id="PanelButtonCommand-pressed" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:1a1d2e;stroke:#BB9AF7;stroke-width:1"/>
+  <rect id="PanelButtonCommand-toggled" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:1a1d2e;stroke:#7AA2F7;stroke-width:1"/>
+  <rect id="PanelButtonCommand-disabled" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:#0F111A;stroke:#2a2c39;stroke-width:1"/>
+</g>
+
+<!-- ====== DEFAULT BUTTON ====== -->
+<g id="PanelButtonCommand-default">
+  <rect id="PanelButtonCommand-default-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:#1a1d2e;stroke:#7AA2F7;stroke-width:1.5"/>
+</g>
+
+<!-- ====== LINE EDIT / INPUT ====== -->
+<g id="LineEdit">
+  <rect id="LineEdit-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="LineEdit-focused" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#7AA2F7;stroke-width:1"/>
+  <rect id="LineEdit-disabled" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#2a2c39;stroke-width:1"/>
+</g>
+
+<!-- ====== COMBO BOX ====== -->
+<g id="ComboBox">
+  <rect id="ComboBox-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="ComboBox-focused" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#1a1d2e;stroke:#7AA2F7;stroke-width:1"/>
+  <rect id="ComboBox-pressed" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:1a1d2e;stroke:#BB9AF7;stroke-width:1"/>
+  <rect id="ComboBox-disabled" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#2a2c39;stroke-width:1"/>
+</g>
+
+<!-- ====== SPIN BOX ====== -->
+<g id="LineEditFrame">
+  <rect id="LineEditFrame-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="LineEditFrame-focused" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#7AA2F7;stroke-width:1"/>
+</g>
+
+<!-- ====== SCROLLBAR GROOVE ====== -->
+<g id="Scrollbar">
+  <rect id="Scrollbar-normal" x="0.5" y="0.5" width="19" height="19"
+    style="fill:#0F111A;stroke:none"/>
+</g>
+
+<!-- ====== SCROLLBAR HANDLE ====== -->
+<g id="ScrollbarSlider">
+  <rect id="ScrollbarSlider-normal" x="2" y="2" width="15" height="15"
+    rx="7" ry="7"
+    style="fill:#1a1d2e;stroke:none"/>
+  <rect id="ScrollbarSlider-focused" x="2" y="2" width="15" height="15"
+    rx="7" ry="7"
+    style="fill:#545c7e;stroke:none"/>
+  <rect id="ScrollbarSlider-pressed" x="2" y="2" width="15" height="15"
+    rx="7" ry="7"
+    style="fill:#7AA2F7;stroke:none"/>
+</g>
+
+<!-- ====== SLIDER GROOVE ====== -->
+<g id="Slider">
+  <rect id="Slider-normal" x="0.5" y="8" width="19" height="4"
+    rx="2" ry="2"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="Slider-focused" x="0.5" y="8" width="19" height="4"
+    rx="2" ry="2"
+    style="fill:#1a1d2e;stroke:#7AA2F7;stroke-width:1"/>
+</g>
+
+<!-- ====== SLIDER HANDLE ====== -->
+<g id="SliderCursor">
+  <circle id="SliderCursor-normal" cx="10" cy="10" r="8"
+    style="fill:#7AA2F7;stroke:#0F111A;stroke-width:1"/>
+  <circle id="SliderCursor-focused" cx="10" cy="10" r="8"
+    style="fill:#BB9AF7;stroke:#0F111A;stroke-width:1"/>
+  <circle id="SliderCursor-pressed" cx="10" cy="10" r="8"
+    style="fill:#7DCFFF;stroke:#0F111A;stroke-width:1"/>
+  <circle id="SliderCursor-disabled" cx="10" cy="10" r="8"
+    style="fill:#1a1d2e;stroke:#0F111A;stroke-width:1"/>
+</g>
+
+<!-- ====== PROGRESS BAR ====== -->
+<g id="Progressbar">
+  <rect id="Progressbar-normal" x="0.5" y="7" width="19" height="6"
+    rx="3" ry="3"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+</g>
+<g id="ProgressbarContents">
+  <rect id="ProgressbarContents-normal" x="0.5" y="7" width="19" height="6"
+    rx="3" ry="3"
+    style="fill:#7AA2F7;stroke:none"/>
+</g>
+
+<!-- ====== CHECK BOX ====== -->
+<g id="CheckBox">
+  <rect id="CheckBox-normal" x="1" y="1" width="18" height="18"
+    rx="3" ry="3"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="CheckBox-focused" x="1" y="1" width="18" height="18"
+    rx="3" ry="3"
+    style="fill:#1a1d2e;stroke:#7AA2F7;stroke-width:1"/>
+  <rect id="CheckBox-checked" x="1" y="1" width="18" height="18"
+    rx="3" ry="3"
+    style="fill:#BB9AF7;stroke:#BB9AF7;stroke-width:1"/>
+  <rect id="CheckBox-checked-focused" x="1" y="1" width="18" height="18"
+    rx="3" ry="3"
+    style="fill:#BB9AF7;stroke:#7AA2F7;stroke-width:1.5"/>
+  <rect id="CheckBox-tristate" x="1" y="1" width="18" height="18"
+    rx="3" ry="3"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="CheckBox-disabled" x="1" y="1" width="18" height="18"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#2a2c39;stroke-width:1"/>
+</g>
+
+<!-- ====== RADIO BUTTON ====== -->
+<g id="RadioButton">
+  <circle id="RadioButton-normal" cx="10" cy="10" r="9"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+  <circle id="RadioButton-focused" cx="10" cy="10" r="9"
+    style="fill:#1a1d2e;stroke:#7AA2F7;stroke-width:1"/>
+  <circle id="RadioButton-checked" cx="10" cy="10" r="9"
+    style="fill:#1a1d2e;stroke:#BB9AF7;stroke-width:1"/>
+  <circle id="RadioButton-checked-focused" cx="10" cy="10" r="9"
+    style="fill:#1a1d2e;stroke:#7AA2F7;stroke-width:1.5"/>
+  <circle id="RadioButton-disabled" cx="10" cy="10" r="9"
+    style="fill:#0F111A;stroke:#2a2c39;stroke-width:1"/>
+  <!-- inner dot for checked state -->
+  <circle id="RadioButtonInterior-checked" cx="10" cy="10" r="5"
+    style="fill:#BB9AF7;stroke:none"/>
+  <circle id="RadioButtonInterior-checked-focused" cx="10" cy="10" r="5"
+    style="fill:#7AA2F7;stroke:none"/>
+</g>
+
+<!-- ====== TAB BAR ====== -->
+<g id="Tab">
+  <rect id="Tab-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="Tab-focused" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:1a1d2e;stroke:#7AA2F7;stroke-width:1"/>
+  <rect id="Tab-toggled" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:1a1d2e;stroke:#BB9AF7;stroke-width:1"/>
+  <rect id="Tab-disabled" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:#0F111A;stroke:#2a2c39;stroke-width:1"/>
+</g>
+
+<!-- ====== TOOLBAR ====== -->
+<g id="Toolbar">
+  <rect id="Toolbar-normal" x="0" y="0" width="20" height="20"
+    style="fill:#1a1d2e;stroke:none"/>
+</g>
+
+<!-- ====== MENU ====== -->
+<g id="Menu">
+  <rect id="Menu-normal" x="0.5" y="0.5" width="19" height="19"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+</g>
+
+<!-- ====== MENU ITEM ====== -->
+<g id="MenuItem">
+  <rect id="MenuItem-normal" x="0" y="0" width="20" height="20"
+    style="fill:none;stroke:none"/>
+  <rect id="MenuItem-focused" x="0" y="0" width="20" height="20"
+    rx="3" ry="3"
+    style="fill:rgba(122,162,247,0.15);stroke:none"/>
+  <rect id="MenuItem-pressed" x="0" y="0" width="20" height="20"
+    rx="3" ry="3"
+    style="fill:rgba(187,154,247,0.2);stroke:none"/>
+</g>
+
+<!-- ====== TOOLTIP ====== -->
+<g id="Tooltip">
+  <rect id="Tooltip-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+</g>
+
+<!-- ====== GROUP BOX ====== -->
+<g id="GroupBox">
+  <rect id="GroupBox-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="4" ry="4"
+    style="fill:none;stroke:#1a1d2e;stroke-width:1"/>
+</g>
+
+<!-- ====== FRAME ====== -->
+<g id="GenericFrame">
+  <rect id="GenericFrame-normal" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="GenericFrame-focused" x="0.5" y="0.5" width="19" height="19"
+    rx="3" ry="3"
+    style="fill:#0F111A;stroke:#7AA2F7;stroke-width:1"/>
+</g>
+
+<!-- ====== HEADER ====== -->
+<g id="HeaderSection">
+  <rect id="HeaderSection-normal" x="0.5" y="0.5" width="19" height="19"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:0.5"/>
+  <rect id="HeaderSection-focused" x="0.5" y="0.5" width="19" height="19"
+    style="fill:1a1d2e;stroke:#7AA2F7;stroke-width:0.5"/>
+  <rect id="HeaderSection-pressed" x="0.5" y="0.5" width="19" height="19"
+    style="fill:1a1d2e;stroke:#BB9AF7;stroke-width:0.5"/>
+</g>
+
+<!-- ====== TREE BRANCH ====== -->
+<g id="TreeExpander">
+  <rect id="TreeExpander-normal" x="2" y="2" width="16" height="16"
+    rx="2" ry="2"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+  <rect id="TreeExpander-focused" x="2" y="2" width="16" height="16"
+    rx="2" ry="2"
+    style="fill:#1a1d2e;stroke:#7AA2F7;stroke-width:1"/>
+</g>
+
+<!-- ====== DOCK WIDGET ====== -->
+<g id="DockWidget">
+  <rect id="DockWidget-normal" x="0.5" y="0.5" width="19" height="19"
+    style="fill:#1a1d2e;stroke:#1a1d2e;stroke-width:1"/>
+</g>
+
+<!-- ====== WINDOW ====== -->
+<g id="Dialog">
+  <rect id="Dialog-normal" x="0" y="0" width="20" height="20"
+    style="fill:#0F111A;stroke:none"/>
+</g>
+<!-- ====== WINDOW BACKGROUND ====== -->
+<g id="WindowBackground">
+  <rect id="WindowBackground-normal" x="0" y="0" width="20" height="20"
+    style="fill:#0F111A;stroke:none""")/>>
+</g>
+
+</svg>
